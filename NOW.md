@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-11-30T18:23:18Z
+updatedAt: 2026-12-02T01:14:21Z
 summary: "Building scalable applications, crafting high-performance PWAs, and integrating AI products."
 projects:
 ---
