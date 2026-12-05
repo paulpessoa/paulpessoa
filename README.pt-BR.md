@@ -10,7 +10,7 @@ Moro em Recife (GMT-3) e trabalho remoto.
 
 ## Experiência
 
-- **Consultor independente, Engenheiro de Software Sênior Fullstack (2026 até hoje).** Desde setembro, para um cliente do setor público: migração de um monolito Java/Struts para microsserviços em Java 21 e Spring Boot com front em React.
+- **Consultor independente, Engenheiro de Software Sênior Fullstack (2026 até hoje).** Desenvolvimento fullstack com Java 21, Spring Boot, React e TypeScript. Detalhes sob confidencialidade.
 - **Traive Finance, Engenheiro de Software (2025).** Marketplace B2B de ag-fintech. Melhorei o carregamento de páginas em cerca de 40% e liderei a migração de mais de 100 endpoints de GraphQL para REST.
 - **GEP Worldwide, via Stack Tecnologias, Engenheiro de Software (2023 a 2025).** SaaS de inteligência de compras usado por mais de 400 empresas. Trabalhei com o time de backend para reduzir o tempo de resposta de APIs críticas de cerca de 3 minutos para algo entre 500 ms e 5 s.
 

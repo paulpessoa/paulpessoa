@@ -10,7 +10,7 @@ Based in Recife, Brazil (GMT-3), working remotely.
 
 ## Work
 
-- **Independent contractor, Senior Fullstack Engineer (2026 to present).** Since September, for a public sector client: migrating a Java/Struts monolith to Java 21 and Spring Boot microservices with a React front end.
+- **Independent contractor, Senior Fullstack Engineer (2026 to present).** Fullstack development with Java 21, Spring Boot, React and TypeScript. Details under confidentiality.
 - **Traive Finance, Software Engineer (2025).** B2B ag-fintech marketplace. Improved page load by about 40% and led the migration of more than 100 endpoints from GraphQL to REST.
 - **GEP Worldwide, via Stack Tecnologias, Software Engineer (2023 to 2025).** Procurement intelligence SaaS used by more than 400 companies. Worked with the backend team to bring critical API responses from about 3 minutes down to between 500 ms and 5 s.
 
