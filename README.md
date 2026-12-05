@@ -1,103 +1,58 @@
-<div align="center">
+# Paul Pessoa
 
-# Hey, I'm Paul Pessoa
+[Português](README.pt-BR.md)
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=building+React+and+Next.js+apps;crafting+fintech+and+SaaS+UIs;designing+high-performance+web+interfaces;creating+AI-assisted+productivity+tools)
+Fullstack software engineer, heavy on frontend (React, Next.js, TypeScript). 5+ years in product engineering teams.
+Based in Recife, Brazil (GMT-3), working remotely.
 
-**FullStack Engineer - Heavy Frontend (ReactJS)**
+[LinkedIn](https://www.linkedin.com/in/paulmspessoa)
+<!-- Enable when the portfolio site is live: [Portfolio](https://paulpessoa.github.io) -->
 
-6+ years of experience building scalable web applications in Ag-Fintech and Enterprise SaaS environments.<br>
-Based in Recife, Brazil (GMT-3) · 6+ years working remotely with distributed teams across US, Europe, and LATAM.
+## Work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-paulmspessoa-blue?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/paulmspessoa)
-[![GitHub](https://img.shields.io/badge/GitHub-paulpessoa-lightgrey?logo=github&logoColor=white&style=flat)](https://github.com/paulpessoa)
-![Profile Views](https://komarev.com/ghpvc/?username=paulpessoa&color=blue&style=flat)
+- **Independent contractor, Senior Fullstack Engineer (2026 to present).** Since September, for a public sector client: migrating a Java/Struts monolith to Java 21 and Spring Boot microservices with a React front end.
+- **Traive Finance, Software Engineer (2025).** B2B ag-fintech marketplace. Improved page load by about 40% and led the migration of more than 100 endpoints from GraphQL to REST.
+- **GEP Worldwide, via Stack Tecnologias, Software Engineer (2023 to 2025).** Procurement intelligence SaaS used by more than 400 companies. Worked with the backend team to bring critical API responses from about 3 minutes down to between 500 ms and 5 s.
 
-</div>
+## Public projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [estagionauta](https://github.com/paulpessoa/estagionauta) ([live](https://estagionauta.com.br)) | Platform for internship seekers: resume analysis, interview simulation, agency directory and application board | React, Vite, Hono, Supabase, OpenAI/Gemini, Stripe |
+| [gaga-list](https://github.com/paulpessoa/gaga-list) ([live](https://gaga-list.vercel.app)) | Collaborative grocery list PWA with photo, voice and chat input | Next.js, React, Supabase, Stripe |
+| [estagionauta-mcp](https://github.com/paulpessoa/estagionauta-mcp) | MCP server that exposes Estagionauta tools to AI assistants, over stdio or HTTP | TypeScript, MCP SDK, Cloudflare Workers |
+| [elm327-scanner](https://github.com/paulpessoa/elm327-scanner) ([live](https://paulpessoa.github.io/elm327-scanner/)) | OBD-II car scanner that runs in the browser, with a demo mode that needs no adapter | JavaScript, Web Bluetooth, Web Serial, PWA |
+| [leilometro-extensao](https://github.com/paulpessoa/leilometro-extensao) ([Chrome Web Store](https://chromewebstore.google.com/detail/oifmcimfbbbjenddghinhddmmihfolpi/)) | Chrome extension that calculates total cost and bid limits in vehicle auctions | Manifest V3, JavaScript |
+| [notidem](https://github.com/paulpessoa/notidem) ([site](https://paulpessoa.github.io/notidem/)) | Chrome extension that drafts LinkedIn and X replies with your own AI key, for you to review before posting | Manifest V3, JavaScript, Web Crypto |
 
-## 💼 Professional Summary
+## Products with private code
 
-* **Ag-Fintech Experience (Traive):** Designed and evolved complex financial interfaces used by agribusiness clients across LATAM, collaborating closely with product, backend, and data teams to sh[...]
-* **Enterprise SaaS Experience (GEP Worldwide):** Contributed to enterprise-grade procurement and analytics platforms serving 400+ global organizations, including 25+ Fortune 500 companies, delive[...]
-* **Mentorship & Community:** Founded **Menvo**, a volunteer mentorship initiative aimed at democratizing access to career guidance and professional development for students.
+- [MENVO](https://menvo.com.br): volunteer mentorship platform. Founder.
+- [TanaTV](https://tanatv.vercel.app): digital signage that lets small businesses run their own videos on smart TVs.
 
----
+## Community
 
-## 🔨 Featured Projects
+- Mentor at [Chingu](https://www.chingu.io) since 2023; community lead and mentor at Monólitos Valley since 2025.
+- Mentor at haCARthon 2026 (Enap/MGI), supporting more than 40 teams.
+- Project evaluator (2025) and mentor (2026) at SerTão Inovador (IFSertãoPE).
+- Hackathons: 1st place at the 2nd Latinoware Hackathon (2020, with MENVO), 2nd place at HackerFest Segovia, Spain (2020), 1st place at Startup Way Health (2024).
 
-### [GagaList 🧺](https://github.com/paulpessoa/gaga-list)
-An AI-powered smart grocery list Progressive Web App (PWA) built for extreme mobile-first performance and household logistics.
-* **Tech Stack:** Next.js 15, Tailwind CSS 4.0, Supabase, Vercel.
-* **Key Features:** Computer Vision (OCR photo-to-list via GPT-4o-mini), Hybrid local audio transcription, real-time map GPS tracking ("Cadê Tu?"), and QR-based instant boarding.
+## Toolbox
 
-### [Estagionauta 🚀](https://github.com/paulpessoa/estagionauta)
-A modern SaaS platform designed to accelerate student integration into the job market.
-* **Tech Stack:** React (Vite), Hono.js (TypeScript), Supabase (PostgreSQL + RLS), Stripe, Brevo, Gemini/OpenAI API, Playwright, Vitest.
-* **Key Features:** Intelligent CV analysis focusing on academic projects, voice-enabled interview simulator, agency integration feed, and internship law recess calculator.
+- **Frontend:** React, Next.js, TypeScript, Vue.js, Tailwind CSS, TanStack Query, Zustand
+- **Backend and data:** Java, Spring Boot, Node.js, REST, GraphQL, PostgreSQL, Supabase
+- **Quality and delivery:** Jest, Playwright, Cypress, SonarQube, CI/CD, Docker, AWS
+- **Applied AI:** coding agents, MCP, RAG
 
-### [Menvo 🤝](https://github.com/paulpessoa/menvo)
-A free mentoring platform connecting experienced professionals with students seeking guidance for their first jobs.
-* **Tech Stack:** Next.js, React, Supabase, Tailwind CSS, Radix UI.
-* **Key Features:** Real-time chat integration, video call booking system, and Google Calendar sync.
+Education: postgraduate degree in Software Architecture, bachelor's degrees in Information Systems and Business Administration.
+Languages: Portuguese (native), English (fluent), Spanish (intermediate).
 
-### [Notidem ✍️](https://github.com/paulpessoa/notidem)
-An open-source Chrome extension that helps users draft genuine, on-brand LinkedIn comments in their own voice.
-* **Tech Stack:** Chrome Manifest V3, Vanilla JavaScript, Web Crypto API (AES-GCM encryption at rest).
-* **Key Features:** Isolated worker background key-handling, context-aware tone selector, local-only storage, and synthetic editor paste.
+## Now
 
-### [Uma Música 🎵](https://umamusica.vercel.app)
-A modern music discovery and playlist management application.
-* **Tech Stack:** React, Next.js, Vercel.
-* **Key Features:** Intuitive music browsing, personalized playlists, and seamless streaming experience.
+Recent activity in public repositories is listed in [NOW.md](NOW.md), refreshed daily by a GitHub Action.
 
----
+## Commit clock
 
-## 🧰 Focus Areas & Tech Stack
+<img src="assets/commit-clock.svg" alt="Radial chart of commit times by hour and weekday" width="400">
 
-* **Frontend Architecture:** React, Next.js, TypeScript, HTML5, CSS3, Sass
-* **State & Data Management:** REST, GraphQL, React Query, Zustand, Supabase, PostgreSQL
-* **Performance & Maintainability:** Component-driven systems, scalable UI patterns, bundle optimization
-* **Observability & Analytics:** Datadog, Clarity, Mixpanel
-* **Cloud Infrastructure:** AWS, Azure, GCP
-* **Modern Developer Tools:** Claude Code, Cursor, Codex, Gemini CLI, Kilo Code, Kiro, Anthropic API, Perplexity, MCP
-
----
-
-## 📊 Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-tau-sage-40.vercel.app/api?username=paulpessoa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats-tau-sage-40.vercel.app/api/top-langs/?username=paulpessoa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-<img src="https://streak-stats.demolab.com/?user=paulpessoa&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-
-</div>
-
----
-
-## ⏱ Commit Clock
-
-<div align="center">
-
-<img src="assets/commit-clock.svg" alt="Commit Clock — when I tend to commit" />
-
-*Inner ring = Monday, outer = Sunday. Midnight at top. Updated weekly.*
-
-</div>
-
----
-
-## 🌍 Languages & Collaboration
-
-* 🗣️ **Languages:** Fluent in English, Portuguese, and conversational Spanish.
-* 👥 **Collaboration:** Highly experienced in international, distributed collaboration.
-
----
-
-<div align="center">
-
-Open to collaboration, open-source projects, and engineering challenges.
-
-</div>
+Midnight at the top, Monday on the inner ring and Sunday on the outer one. Updated weekly.
