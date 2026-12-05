@@ -1,14 +1,17 @@
+**English** | [Português](https://github.com/paulpessoa/paulpessoa/blob/main/README.pt-BR.md)
+
 <div align="center">
 
 # Hey, I'm Paul Pessoa
 
 ![Typing SVG](https://readme-typing-svg.demolab.com/?lines=building+React+and+Next.js+apps;crafting+fintech+and+SaaS+UIs;designing+high-performance+web+interfaces;creating+AI-assisted+productivity+tools)
 
-**FullStack Engineer - Heavy Frontend (ReactJS)**
+**Fullstack Engineer · Heavy Frontend (React)**
 
 6+ years of experience building scalable web applications in Ag-Fintech and Enterprise SaaS environments.<br>
-Based in Recife, Brazil (GMT-3) · 6+ years working remotely with distributed teams across US, Europe, and LATAM.
+Based in Recife, Brazil (GMT-3) · 6+ years working remotely with distributed teams across the US, Europe and LATAM.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-paulpessoa.github.io-14566b?logo=astro&logoColor=white&style=flat)](https://paulpessoa.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-paulmspessoa-blue?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/paulmspessoa)
 [![GitHub](https://img.shields.io/badge/GitHub-paulpessoa-lightgrey?logo=github&logoColor=white&style=flat)](https://github.com/paulpessoa)
 ![Profile Views](https://komarev.com/ghpvc/?username=paulpessoa&color=blue&style=flat)
@@ -19,38 +22,26 @@ Based in Recife, Brazil (GMT-3) · 6+ years working remotely with distributed te
 
 ## 💼 Professional Summary
 
-* **Ag-Fintech Experience (Traive):** Designed and evolved complex financial interfaces used by agribusiness clients across LATAM, collaborating closely with product, backend, and data teams to sh[...]
-* **Enterprise SaaS Experience (GEP Worldwide):** Contributed to enterprise-grade procurement and analytics platforms serving 400+ global organizations, including 25+ Fortune 500 companies, delive[...]
-* **Mentorship & Community:** Founded **Menvo**, a volunteer mentorship initiative aimed at democratizing access to career guidance and professional development for students.
+* **Ag-Fintech (Traive):** Designed and evolved complex financial interfaces used by agribusiness clients across LATAM, working closely with product, backend and data teams. Led the migration of 100+ endpoints from GraphQL to REST and cut page load time by about 40%.
+* **Enterprise SaaS (GEP Worldwide):** Contributed to enterprise procurement and analytics platforms serving 400+ organizations, including 25+ Fortune 500 companies. Worked with the backend team to bring critical API responses from about 3 minutes down to 500 ms–5 s.
+* **Mentorship & Community:** Founded **[Menvo](https://www.menvo.com.br)**, a free volunteer mentoring platform that helps students and early-career people get career guidance and their first job.
 
 ---
 
 ## 🔨 Featured Projects
 
-### [GagaList 🧺](https://github.com/paulpessoa/gaga-list)
-An AI-powered smart grocery list Progressive Web App (PWA) built for extreme mobile-first performance and household logistics.
-* **Tech Stack:** Next.js 15, Tailwind CSS 4.0, Supabase, Vercel.
-* **Key Features:** Computer Vision (OCR photo-to-list via GPT-4o-mini), Hybrid local audio transcription, real-time map GPS tracking ("Cadê Tu?"), and QR-based instant boarding.
+* **[Estagionauta](https://github.com/paulpessoa/estagionauta)**: AI-assisted career toolkit for Brazilian interns (resume analysis, interview simulation, application tracking, internship-law tools and an agent that acts on your account). [Live](https://estagionauta.com.br)
+* **[estagionauta-mcp](https://github.com/paulpessoa/estagionauta-mcp)**: MCP server that lets AI assistants calculate internship recess, search internship agencies and read your Estagionauta application board, remote on Cloudflare Workers or local via `npx`. [npm](https://www.npmjs.com/package/estagionauta-mcp)
+* **[GagaList](https://github.com/paulpessoa/gaga-list)**: Collaborative grocery lists with real-time chat and presence, AI that turns photos and voice into items, and an assistant you can use by text, live voice, Alexa or MCP. [Live](https://gaga-list.vercel.app)
+* **[Notidem](https://github.com/paulpessoa/notidem)**: Open-source Chrome extension that drafts genuine LinkedIn and X replies in your own voice; it never posts for you. [Site](https://paulpessoa.github.io/notidem/)
+* **[Leilômetro](https://github.com/paulpessoa/leilometro-extensao)**: Chrome extension for vehicle auctions that shows total cost, maximum bid and km/year right on the lot page. [Chrome Web Store](https://chromewebstore.google.com/detail/oifmcimfbbbjenddghinhddmmihfolpi/)
+* **[ELM327 Scanner](https://github.com/paulpessoa/elm327-scanner)**: OBD-II car scanner in the browser over Web Bluetooth or Web Serial; no build, no account, data stays on the device. [Live](https://paulpessoa.github.io/elm327-scanner/)
+* **[RecPass](https://github.com/paulpessoa/recpass)**: NFC check-in with accessible, context-aware routes for the REC'n'Play festival in Recife, built at Ideathon P&D Design 2026. [Live](https://recpass.vercel.app)
+* **[1Música](https://github.com/paulpessoa/umamusica)**: An AI interviewer turns a real story into lyrics and a personalized song for R$ 1 via Pix. [Live](https://umamusica.vercel.app)
+* **[HandFood](https://github.com/paulpessoa/hand-toten)**: Touchless fast-food kiosk prototype: hand-gesture navigation with MediaPipe and voice notes with the Web Speech API, in plain JavaScript.
+* **[Portfolio](https://github.com/paulpessoa/paulpessoa.github.io)**: My trilingual (EN/PT/ES) static portfolio, built with Astro and deployed to GitHub Pages. [Live](https://paulpessoa.github.io)
 
-### [Estagionauta 🚀](https://github.com/paulpessoa/estagionauta)
-A modern SaaS platform designed to accelerate student integration into the job market.
-* **Tech Stack:** React (Vite), Hono.js (TypeScript), Supabase (PostgreSQL + RLS), Stripe, Brevo, Gemini/OpenAI API, Playwright, Vitest.
-* **Key Features:** Intelligent CV analysis focusing on academic projects, voice-enabled interview simulator, agency integration feed, and internship law recess calculator.
-
-### [Menvo 🤝](https://github.com/paulpessoa/menvo)
-A free mentoring platform connecting experienced professionals with students seeking guidance for their first jobs.
-* **Tech Stack:** Next.js, React, Supabase, Tailwind CSS, Radix UI.
-* **Key Features:** Real-time chat integration, video call booking system, and Google Calendar sync.
-
-### [Notidem ✍️](https://github.com/paulpessoa/notidem)
-An open-source Chrome extension that helps users draft genuine, on-brand LinkedIn comments in their own voice.
-* **Tech Stack:** Chrome Manifest V3, Vanilla JavaScript, Web Crypto API (AES-GCM encryption at rest).
-* **Key Features:** Isolated worker background key-handling, context-aware tone selector, local-only storage, and synthetic editor paste.
-
-### [Uma Música 🎵](https://umamusica.vercel.app)
-A modern music discovery and playlist management application.
-* **Tech Stack:** React, Next.js, Vercel.
-* **Key Features:** Intuitive music browsing, personalized playlists, and seamless streaming experience.
+What I've been committing to lately: [NOW.md](https://github.com/paulpessoa/paulpessoa/blob/main/NOW.md) (refreshed nightly from public repos).
 
 ---
 
