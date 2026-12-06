@@ -24,7 +24,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 GITHUB_USER = "paulpessoa"
-DAYS_BACK = 14
+# Try the short window first; widen it only when there is nothing to show.
+WINDOWS_DAYS = (14, 90)
 MAX_REPOS = 15
 MAX_COMMITS_PER_REPO = 8
 MAX_PROJECTS = 8
@@ -79,11 +80,11 @@ def is_noise(msg: str) -> bool:
     return m.startswith(NOISE_PREFIXES)
 
 
-def recent_commits(repo: str) -> list[dict]:
+def recent_commits(repo: str, days: int) -> list[dict]:
     # Over-fetch so we can drop noise (merges, dependabot bumps) and still have
     # enough meaningful commits to surface.
     fetch_per_repo = MAX_COMMITS_PER_REPO * 4
-    since = (datetime.now(timezone.utc) - timedelta(days=DAYS_BACK)).strftime(
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).strftime(
         "%Y-%m-%dT%H:%M:%SZ"
     )
     try:
@@ -119,14 +120,14 @@ def recent_commits(repo: str) -> list[dict]:
     return out
 
 
-def external_contributions() -> list[dict]:
+def external_contributions(days: int) -> list[dict]:
     """Commits authored by GITHUB_USER in repos owned by someone else.
 
     Uses the search/commits API, which indexes default-branch commits across
     all public repos. Requires an authenticated token (we pass GITHUB_TOKEN
     via gh()). Results are capped per-repo to mirror own-repo behavior.
     """
-    since_dt = datetime.now(timezone.utc) - timedelta(days=DAYS_BACK)
+    since_dt = datetime.now(timezone.utc) - timedelta(days=days)
     try:
         data = gh(
             f"/search/commits?q=author:{GITHUB_USER}"
@@ -279,7 +280,7 @@ def summarize_groups(groups: list[dict]) -> tuple[str, dict[str, str]]:
     descriptions. Falls back to deterministic strings when the API is
     unavailable.
     """
-    fallback_summary = "Building scalable applications, crafting high-performance PWAs, and integrating AI products."
+    fallback_summary = "Recent work across public repositories."
     fallback_descs = {g["repo"]: fallback_description(g) for g in groups}
 
     if not ANTHROPIC_API_KEY or not groups:
@@ -345,13 +346,13 @@ def summarize_groups(groups: list[dict]) -> tuple[str, dict[str, str]]:
     return summary or fallback_summary, descs
 
 
-def write_now_md(summary: str, projects: list[dict]) -> None:
+def write_now_md(summary: str, projects: list[dict], days: int) -> None:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     lines = [
         "---",
         f"updatedAt: {now}",
         f"summary: {json.dumps(summary)}",
-        "projects:",
+        "projects:" if projects else "projects: []",
     ]
     for p in projects:
         entry = (
@@ -367,17 +368,23 @@ def write_now_md(summary: str, projects: list[dict]) -> None:
     lines += [
         "## now.working",
         "",
-        "_Auto-updated nightly. Public-repo commits only._",
+        f"_Auto-updated daily. Public-repo commits from the last {days} days._",
         "",
-        f"**Right now:** {summary}",
-        "",
-        "| Project | Commits | Activity | Latest |",
-        "|---|---|---|---|",
     ]
-    for p in projects:
-        lines.append(
-            f"| {p['repo']} | {p['count']} | {p['msg']} | {p['ts']} |"
-        )
+    if projects:
+        lines += [
+            f"**Right now:** {summary}",
+            "",
+            "| Project | Commits | Activity | Latest |",
+            "|---|---|---|---|",
+        ]
+        for p in projects:
+            activity = p["msg"].replace("|", "/")
+            lines.append(
+                f"| {p['repo']} | {p['count']} | {activity} | {p['ts']} |"
+            )
+    else:
+        lines.append(summary)
     lines.append("")
     with open(OUTPUT_PATH, "w") as f:
         f.write("\n".join(lines))
@@ -389,13 +396,15 @@ def main() -> None:
     repos = list_public_repos()
     print(f"  {len(repos)} repos: {', '.join(repos)}")
 
-    print("Collecting recent commits (own repos)...")
     all_commits: list[dict] = []
-    for r in repos:
-        all_commits.extend(recent_commits(r))
-
-    print("Collecting external contributions via search/commits...")
-    all_commits.extend(external_contributions())
+    days = WINDOWS_DAYS[0]
+    for days in WINDOWS_DAYS:
+        print(f"Collecting commits from the last {days} days...")
+        for r in repos:
+            all_commits.extend(recent_commits(r, days))
+        all_commits.extend(external_contributions(days))
+        if all_commits:
+            break
 
     seen: set[tuple[str, str]] = set()
     deduped: list[dict] = []
@@ -408,13 +417,15 @@ def main() -> None:
     all_commits = deduped
     all_commits.sort(key=lambda c: c["date"], reverse=True)
 
-    print(f"  {len(all_commits)} commits in last {DAYS_BACK} days")
+    print(f"  {len(all_commits)} commits in last {days} days")
 
     groups = group_by_repo(all_commits)[:MAX_PROJECTS]
     print(f"  {len(groups)} projects: {', '.join(g['repo'] for g in groups)}")
 
     print("Summarizing via Claude Haiku...")
     summary, descs = summarize_groups(groups)
+    if not groups:
+        summary = f"No public commits in the last {days} days."
     print(f"  summary: {summary}")
 
     display = []
@@ -430,7 +441,7 @@ def main() -> None:
                 "tag": tag_for(msg),
             }
         )
-    write_now_md(summary, display)
+    write_now_md(summary, display, days)
 
 
 if __name__ == "__main__":
