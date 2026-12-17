@@ -1,5 +1,5 @@
 ---
-updatedAt: 2026-12-16T16:42:22Z
+updatedAt: 2026-12-17T12:23:25Z
 summary: "Recent work across public repositories."
 projects:
   - { repo: "paulpessoa.github.io", commits: 8, msg: "feat: experi\u00eancia atual mais objetiva nos 3 idiomas", latest_sha: "1b89a33", ts: "1w", tag: g }
